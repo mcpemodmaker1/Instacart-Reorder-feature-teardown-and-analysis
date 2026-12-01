@@ -34,8 +34,8 @@ Does customer reorder behavior vary? And how can we use that to improve Instacar
 
 ## Files
 
-- https://github.com/mcpemodmaker1/Instacart-Reorder-feature-teardown-and-analysis/blob/main/Instacart.ipynb: the analysis notebook
-- `teardown.md`: the full teardown
+- the analysis notebook: https://github.com/mcpemodmaker1/Instacart-Reorder-feature-teardown-and-analysis/blob/main/Instacart.ipynb
+- the full teardown: https://github.com/mcpemodmaker1/Instacart-Reorder-feature-teardown-and-analysis/blob/main/instacard%20feature%20teardown.md
 - `[chart and CSV file names]`
 
 ## Data
