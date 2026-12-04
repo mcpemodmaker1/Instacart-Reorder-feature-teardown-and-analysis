@@ -41,8 +41,6 @@ https://colab.research.google.com/drive/1XdbMxcelZBeS19C2MBXmOE7PZRQy3VJz#scroll
 
 ## Data
 
-[Link to the dataset page and its name.] The raw data files are not included in this repository.
-
-## AI note
+[[Kaggle: Instacart Market Basket Analysis dataset](https://www.kaggle.com/datasets/psparks/instacart-market-basket-analysis)] 
 
 [Your note on how AI helped with planning and code, and that you ran and checked the outputs.]
