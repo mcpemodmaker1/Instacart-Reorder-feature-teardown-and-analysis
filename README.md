@@ -43,4 +43,5 @@ https://colab.research.google.com/drive/1XdbMxcelZBeS19C2MBXmOE7PZRQy3VJz#scroll
 
 [[Kaggle: Instacart Market Basket Analysis dataset](https://www.kaggle.com/datasets/psparks/instacart-market-basket-analysis)] 
 
-[Your note on how AI helped with planning and code, and that you ran and checked the outputs.]
+## Notes
+AI assistance was used for some analysis and coding aspects. I reviewed and ran all analysis and checked outputs. 
